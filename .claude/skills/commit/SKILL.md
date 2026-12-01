@@ -49,4 +49,6 @@ refs: AB#103883
 - Never bypass hooks (`--no-verify`); never amend pushed commits.
 - If the changes cover unrelated concerns, suggest splitting them.
 
+Reference: https://www.conventionalcommits.org/en/v1.0.0/
+
 ## My additions
